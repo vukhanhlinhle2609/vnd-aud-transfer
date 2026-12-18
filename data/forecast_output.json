@@ -120,11 +120,11 @@
     {
       "horizon": 6,
       "date": "2026-12-24",
-      "estimate": 17069.00353639377,
-      "change": -57.86646360622791,
-      "change_pct": -0.33786946246586747,
-      "low": 16796.710732386175,
-      "high": 17341.296340401368,
+      "estimate": 17051.860156690018,
+      "change": -75.00984330998253,
+      "change_pct": -0.4379658589688748,
+      "low": 16779.56735268242,
+      "high": 17324.152960697615,
       "mae": 171.31083016212358,
       "baseline_mae": 168.62000000000006,
       "improvement_pct": -1.59579537547356,
@@ -136,8 +136,8 @@
       "scale": 0.5,
       "tuning_mae": 94.92721911508036,
       "training_window": 180,
-      "probability_lower": 73.33333333333333,
-      "probability_higher": 26.666666666666668,
+      "probability_lower": 75.0,
+      "probability_higher": 25.0,
       "beats_baseline": false
     },
     {
@@ -6102,9 +6102,9 @@
     {
       "key": "vix",
       "label": "Global market volatility (VIX)",
-      "value": 23.77,
-      "change_5d": 14.664737095996138,
-      "date": "2026-12-16"
+      "value": 20.38,
+      "change_5d": -22.302706824247053,
+      "date": "2026-12-17"
     },
     {
       "key": "brent_oil",
@@ -6116,16 +6116,16 @@
     {
       "key": "us_10y",
       "label": "US 10-year yield",
-      "value": 4.9,
-      "change_5d": -0.40650406504064707,
-      "date": "2026-12-16"
+      "value": 4.99,
+      "change_5d": 1.217038539553772,
+      "date": "2026-12-17"
     },
     {
       "key": "sp500",
       "label": "Global equities (S&P 500)",
-      "value": 6974.08,
-      "change_5d": -3.9127481548125065,
-      "date": "2026-12-16"
+      "value": 7196.6,
+      "change_5d": 2.1291209765886165,
+      "date": "2026-12-17"
     },
     {
       "key": "rba_cash_rate",
